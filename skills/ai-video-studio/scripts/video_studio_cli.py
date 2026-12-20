@@ -781,6 +781,14 @@ def cmd_captions(args: argparse.Namespace) -> int:
     srt_path = pathlib.Path(f"{out_prefix}.srt")
     ass_path = pathlib.Path(f"{out_prefix}.ass")
 
+    # Strip tighten.py cut markers (<-, ●) so they never leak into rendered subtitles.
+    for sub_file in (srt_path, ass_path):
+        if sub_file.exists():
+            raw_sub = sub_file.read_text(encoding="utf-8-sig")
+            cleaned_sub = raw_sub.replace("<-", "").replace("\u25cf", "")
+            if cleaned_sub != raw_sub:
+                sub_file.write_text(cleaned_sub, encoding="utf-8")
+
     burned_path = None
     if args.burn_input and args.burn_output:
         ffmpeg_bin = which_bin("ffmpeg")
