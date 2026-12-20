@@ -4,14 +4,16 @@ Turn any idea, script, voice recording, or talking-head video into a polished, c
 
 ## 1-Minute Setup (For Anyone You Share This With)
 
-1. **Install the plugin:**
-   - **Windows (PowerShell):** Right-click `install.ps1` -> **Run with PowerShell**, or run:
+[![Open Voice Studio in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/vyas-1234/ai-video-studio/blob/main/assets/voice_clone_colab.ipynb)
+
+1. **Download or clone this repository, then install the plugin:**
+   - **Windows (PowerShell):** Download ZIP (or `git clone https://github.com/vyas-1234/ai-video-studio.git`), open the folder, right-click `install.ps1` -> **Run with PowerShell**, or run:
      ```powershell
-     powershell -ExecutionPolicy Bypass -File .\install.ps1
+     git clone https://github.com/vyas-1234/ai-video-studio.git; cd ai-video-studio; powershell -ExecutionPolicy Bypass -File .\install.ps1
      ```
    - **macOS / Linux:**
      ```bash
-     chmod +x install.sh && ./install.sh
+     git clone https://github.com/vyas-1234/ai-video-studio.git && cd ai-video-studio && chmod +x install.sh && ./install.sh
      ```
 2. **Open Antigravity** and ask for your video—Antigravity will automatically check & install any missing tools (`Node.js >= 22`, `FFmpeg`, `git`, `uv`, `ytb-edit-kit`) on first run.
 
