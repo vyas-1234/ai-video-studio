@@ -1,0 +1,12 @@
+{
+  "name": "ai-video-studio",
+  "displayName": "AI Video Studio",
+  "version": "1.0.0",
+  "description": "End-to-end automated video creation for non-technical creators: educational explainers, product marketing demos, and talking-head or faceless Reels/YouTube videos with free voice narration, Colab voice cloning, auto-captions, and HyperFrames rendering.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Create a 45-second vertical Reel explaining how HTTPS works with free narration",
+    "Make a 30-second product promo video for my app or business",
+    "Edit my talking-head video: cut silences, add captions, and highlight key points"
+  ]
+}
